@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basketball Players CRUD</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px; }
+  h1 { text-align: center; color: #670d79; }
+  #container { max-width: 600px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+  .form-group { margin-bottom: 15px; }
+  label { display: block; font-weight: bold; margin-bottom: 5px; }
+  input[type="text"], input[type="number"] { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+  button { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; margin-right: 10px; color: white; }
+  #add { background-color: #ca4c12; }
+  #update { background-color: #800a80; }
+  #delete { background-color: #6c757d; }
+  #add:hover { background-color: #a05f45; }
+  #update:hover { background-color: #6a086a; }
+  #delete:hover { background-color: #545b62; }
+  #player-list { margin-top: 30px; }
+  table { width: 100%; border-collapse: collapse; }
+  table th, table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+  table th { background-color: #f2f2f2; }
+  a { margin-right: 10px; color: blue; cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<h1>BASKETBALL PLAYERS</h1>
+<div id="container">
+  <div class="form-group">
+    <label>Player Name *</label>
+    <input type="text" id="player_name">
+  </div>
+  <div class="form-group">
+    <label>Team *</label>
+    <input type="text" id="team">
+  </div>
+  <div class="form-group">
+    <label>Position</label>
+    <input type="text" id="position">
+  </div>
+  <div class="form-group">
+    <label>Jersey Number</label>
+    <input type="number" id="jersey_number" min="0">
+  </div>
+  <div class="form-group">
+    <label>Points Per Game</label>
+    <input type="number" id="points_per_game" step="0.1" min="0">
+  </div>
+  <input type="hidden" id="ID">
+  <button id="add">Add Player</button>
+  <button id="update" >Update Player</button><button id="update" style="display:none;">Update</button>
+  <button id="delete">Delete</button>
+</div>
+
+<div id="player-list"></div>
+
+<script src="indes.js"></script>
+</body>
+</html>
